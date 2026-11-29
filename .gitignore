@@ -1,0 +1,14 @@
+# live activity and local state, written by the hooks and the dashboard
+.office/events.jsonl
+.office/usage*.json*
+.office/doc-tools/node_modules/
+.claude/settings.local.json
+.office/chats/
+.office/dashboard.log
+# Dijana semula oleh pemasang di setiap komputer (laluan & kunci khusus mesin)
+office.json
+.claude/settings.json
+staff/*/.claude/settings.json
+start-office.sh
+Start AI Office.*
+.office/doc-tools/README.md

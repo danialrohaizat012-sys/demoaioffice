@@ -1,0 +1,11 @@
+{
+  "name": "ai-office-doc-tools",
+  "private": true,
+  "main": "index.cjs",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "docx": "^9.16.2",
+    "exceljs": "^4.4.0",
+    "pptxgenjs": "^3.12.0"
+  }
+}
